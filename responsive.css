@@ -1,5 +1,38 @@
-@media (max-width: 430px){
-      .slider_item img {
+/* Celular (iPhone): todo en una sola columna */
+@media (max-width: 430px) {
+
+    /* Barra superior y menú */
+    .barra_c {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .cabecera_contenido {
+        flex-wrap: wrap; /* el menú baja a su propia línea */
+    }
+
+    .cabecera_contenido img {
+        width: 100px;
+        height: auto;
+    }
+
+    /* Menú hamburguesa */
+    .boton_menu {
+        display: block;
+    }
+
+    .menu {
+        display: none; /* escondido hasta tocar el botón */
+        width: 100%;
+    }
+
+    .menu ul {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    /* Carrusel */
+    .slider_item img {
         height: 380px;
     }
 
@@ -19,17 +52,32 @@
     .slider_flechas {
         padding: 0 10px;
     }
-}
 
-@media (max-width: 430px) {
+    .acordeon {
+        grid-template-columns: 1fr;
+    }
+
+
+    .nosotros {
+        padding: 20px;
+    }
+
+    .tarjetas {
+        flex-direction: column;
+    }
+
+
     .certificados img {
         width: 100px;
         height: 100px;
     }
-}
 
-@media (max-width: 768px) {
     .cv .doctores {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 1fr;
+    }
+
+
+    .galeria .contenedor {
+        grid-template-columns: 1fr;
     }
 }

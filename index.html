@@ -24,7 +24,7 @@
     <div class="barra_superior">
       <div class="ancho barra_c">
         <p>
-          <i class="fa-solid fa-location-dot " aria-hidden="true"></i>
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
           Calle 60 #245, Centro, Mérida, Yucatán
         </p>
         <p>
@@ -45,6 +45,10 @@
           <img src="images/logo_vitalia.png" alt="" />
           <span>VITALIA</span>
         </a>
+
+        <button class="boton_menu" id="boton_menu" aria-label="Abrir menú">
+          <i class="fa-solid fa-bars"></i>
+        </button>
 
         <nav class="menu" id="menu" aria-label="Menú principal">
           <ul>
@@ -114,21 +118,26 @@
           <div class="slider_flechas" id="slider_flechas"></div>
         </div>
       </section>
-<br><br>
+      <br /><br />
       <section class="servicios" id="servicios">
         <article class="ancho contenedor">
           <div class="titulo wow fadeInDown">
-            <p class="subtitulo"><span>Contamos con personal capacitado</span></p>
+            <p class="subtitulo">
+              <span>Contamos con personal capacitado</span>
+            </p>
             <h1>Servicios</h1>
-            <br>
+            <br />
           </div>
 
           <div class="acordeon">
-            <details class="acordeon_item wow fadeInUp" data-wow-delay="0.0s">
-              <summary class="acordeon_titulo">
+            <div class="acordeon_item wow fadeInUp" data-wow-delay="0.0s">
+              <div class="acordeon_titulo">
                 <img src="images/limpieza-dental.png" alt="Limpieza dental" />
-                <i class="fa-solid fa-square-caret-down flecha" aria-hidden="true"></i>
-              </summary>
+                <i
+                  class="fa-solid fa-square-caret-down flecha"
+                  aria-hidden="true"
+                ></i>
+              </div>
               <div class="acordeon_contenido">
                 <h3>Limpieza Dental</h3>
                 <p>
@@ -136,13 +145,19 @@
                   Tempora quaerat illo itaque ipsum.
                 </p>
               </div>
-            </details>
+            </div>
 
-            <details class="acordeon_item wow fadeInUp" data-wow-delay="0.2s">
-              <summary class="acordeon_titulo">
-                <img src="images/tratamiento-de-caries.png" alt="Tratamiento de caries" />
-                <i class="fa-solid fa-square-caret-down flecha" aria-hidden="true"></i>
-              </summary>
+            <div class="acordeon_item wow fadeInUp" data-wow-delay="0.2s">
+              <div class="acordeon_titulo">
+                <img
+                  src="images/tratamiento-de-caries.png"
+                  alt="Tratamiento de caries"
+                />
+                <i
+                  class="fa-solid fa-square-caret-down flecha"
+                  aria-hidden="true"
+                ></i>
+              </div>
               <div class="acordeon_contenido">
                 <h3>Tratamiento de caries</h3>
                 <p>
@@ -150,13 +165,19 @@
                   Tempora quaerat illo itaque ipsum.
                 </p>
               </div>
-            </details>
+            </div>
 
-            <details class="acordeon_item wow fadeInUp" data-wow-delay="0.4s">
-              <summary class="acordeon_titulo">
-                <img src="images/extraccion-de-muelas.png" alt="Extracción de muelas" />
-                <i class="fa-solid fa-square-caret-down flecha" aria-hidden="true"></i>
-              </summary>
+            <div class="acordeon_item wow fadeInUp" data-wow-delay="0.4s">
+              <div class="acordeon_titulo">
+                <img
+                  src="images/extraccion-de-muelas.png"
+                  alt="Extracción de muelas"
+                />
+                <i
+                  class="fa-solid fa-square-caret-down flecha"
+                  aria-hidden="true"
+                ></i>
+              </div>
               <div class="acordeon_contenido">
                 <h3>Extracción de muelas</h3>
                 <p>
@@ -164,17 +185,17 @@
                   Tempora quaerat illo itaque ipsum.
                 </p>
               </div>
-            </details>
+            </div>
           </div>
         </article>
       </section>
-<br><br>
+      <br /><br />
       <section class="nosotros ancho" id="nosotros">
         <article class="ancho contenedor">
           <div class="titulo wow fadeInDown">
             <h1>Nosotros</h1>
           </div>
-          <br>
+          <br />
           <div class="tarjetas">
             <!-- Tarjeta 1 -->
             <div class="tarjeta wow fadeInUp" data-wow-delay="0.0s">
@@ -218,80 +239,280 @@
           </div>
         </article>
       </section>
-      <br><br>
+      <br /><br />
 
       <section class="doctores" id="doctores">
         <article class="ancho contenedor">
           <div class="titulo">
             <h1>Doctores</h1>
-            <p>Conoce a nuestros profesionales de tu salud dental, los cuales te brindarán la mejor atención, ya que están certificados y cuentan con especialidades que los avalan con certificados: </p>
+            <p>
+              Conoce a nuestros profesionales de tu salud dental, los cuales te
+              brindarán la mejor atención, ya que están certificados y cuentan
+              con especialidades que los avalan con certificados:
+            </p>
           </div>
-        <div class="certificados">
-          <div class="tarjeta wow fadeInUp" data-wow-delay="0.0s">
-            <img src="images/certificado-1.png" alt="Certificado 1">
-          </div>
-          <div class="tarjeta wow fadeInUp" data-wow-delay="0.0s">
-            <img src="images/certificado-2.png" alt="Certificado 1">
-          </div>
-          <div class="tarjeta wow fadeInUp" data-wow-delay="0.0s">
-            <img src="images/certificado-3.png" alt="Certificado 1">
-          </div>
-        </div>
-        <div class="cv">
-          <div class="doctores">
-            <div class="dentista">
-              <img src="images/Dentista-01.png" alt="Dentista de Vitalia">
-              <div class="dentista_info">
-                <h3>Dra. Rebeca Sánchez</h3>
-                <a href="#" class="boton boton_cabecera">Más información</a>
-              </div>
+          <div class="certificados">
+            <div class="tarjeta wow fadeInUp" data-wow-delay="0.0s">
+              <img src="images/certificado-1.png" alt="Certificado 1" />
             </div>
-            <div class="dentista">
-              <img src="images/Dentista-02.png" alt="Dentista de Vitalia">
-              <div class="dentista_info">
-                <h3>Dr. Aldo Rodriguez</h3>
-                <a href="#" class="boton boton_cabecera">Más información</a>
-              </div>
+            <div class="tarjeta wow fadeInUp" data-wow-delay="0.0s">
+              <img src="images/certificado-2.png" alt="Certificado 1" />
             </div>
-            <div class="dentista">
-              <img src="images/Dentista-03.png" alt="Dentista de Vitalia">
-              <div class="dentista_info">
-                <h3>Dra. Karla Manriquez</h3>
-                <a href="#" class="boton boton_cabecera">Más información</a>
-              </div>
-            </div>
-            <div class="dentista">
-              <img src="images/Dentista-04.png" alt="Dentista de Vitalia">
-              <div class="dentista_info">
-                <h3>Dr. Jose García</h3>
-                <a href="#" class="boton boton_cabecera">Más información</a>
-              </div>
-            </div>
-            <div class="dentista">
-              <img src="images/Dentista-05.png" alt="Dentista de Vitalia">
-              <div class="dentista_info">
-                <h3>Dra. Mayra Martínez</h3>
-                <a href="#" class="boton boton_cabecera">Más información</a>
-              </div>
-            </div>
-            <div class="dentista">
-              <img src="images/Dentista-06.png" alt="Dentista de Vitalia">
-              <div class="dentista_info">
-                <h3>Dr. Brayan Salvatore</h3>
-                <a href="#" class="boton boton_cabecera">Más información</a>
-              </div>
+            <div class="tarjeta wow fadeInUp" data-wow-delay="0.0s">
+              <img src="images/certificado-3.png" alt="Certificado 1" />
             </div>
           </div>
-        </div>
+          <div class="cv">
+            <div class="doctores">
+              <div class="dentista">
+                <img src="images/Dentista-01.png" alt="Dentista de Vitalia" />
+                <div class="dentista_info">
+                  <h3>Dra. Rebeca Sánchez</h3>
+                  <a href="#" class="boton boton_cabecera">Más información</a>
+                </div>
+              </div>
+              <div class="dentista">
+                <img src="images/Dentista-02.png" alt="Dentista de Vitalia" />
+                <div class="dentista_info">
+                  <h3>Dr. Aldo Rodriguez</h3>
+                  <a href="#" class="boton boton_cabecera">Más información</a>
+                </div>
+              </div>
+              <div class="dentista">
+                <img src="images/Dentista-03.png" alt="Dentista de Vitalia" />
+                <div class="dentista_info">
+                  <h3>Dra. Karla Manriquez</h3>
+                  <a href="#" class="boton boton_cabecera">Más información</a>
+                </div>
+              </div>
+              <div class="dentista">
+                <img src="images/Dentista-04.png" alt="Dentista de Vitalia" />
+                <div class="dentista_info">
+                  <h3>Dr. Jose García</h3>
+                  <a href="#" class="boton boton_cabecera">Más información</a>
+                </div>
+              </div>
+              <div class="dentista">
+                <img src="images/Dentista-05.png" alt="Dentista de Vitalia" />
+                <div class="dentista_info">
+                  <h3>Dra. Mayra Martínez</h3>
+                  <a href="#" class="boton boton_cabecera">Más información</a>
+                </div>
+              </div>
+              <div class="dentista">
+                <img src="images/Dentista-06.png" alt="Dentista de Vitalia" />
+                <div class="dentista_info">
+                  <h3>Dr. Brayan Salvatore</h3>
+                  <a href="#" class="boton boton_cabecera">Más información</a>
+                </div>
+              </div>
+            </div>
+          </div>
         </article>
       </section>
-      <br><br>
+      <br /><br />
+      <section class="galeria" id="galeria">
+        <article class="contenedor ancho">
+          <div class="titulo">
+            <h1>Galería</h1>
+            <p>
+              En Vitalia nuestros procedimientos son profesionales ya que,
+              utilizamos materiales de calidad y herramientas sanitizadas con un
+              riguroso proceso.
+            </p>
+          </div>
+          <div class="foto">
+            <img src="images/Revision-dental.png" alt="Revision dental" />
+          </div>
+          <div class="foto">
+            <img
+              src="images/Planificacion-implantes.png"
+              alt="Planificacion de implantes"
+            />
+          </div>
+          <div class="foto">
+            <img
+              src="images/Ortodoncia-alineadores.png"
+              alt="Ortodoncia de alineadores"
+            />
+          </div>
+          <div class="foto">
+            <img src="images/Odontopediatria.png" alt="Odontopediatria" />
+          </div>
+          <div class="foto">
+            <img src="images/Limpieza.png" alt="Limpieza general" />
+          </div>
+          <div class="foto">
+            <img
+              src="images/Blanqueamiento-dental.png"
+              alt="Blanqueamiento dental"
+            />
+          </div>
+        </article>
+      </section>
+      <br /><br />
+      <section class="preguntas" id="preguntas">
+        <article class="contenedor ancho">
+          <div class="titulo wow fadeInDown">
+            <h1>Preguntas frecuentes</h1>
+          </div>
+          <div class="acordeon">
+            <div class="acordeon_item wow fadeInUp" data-wow-delay="0.0s">
+              <div class="acordeon_titulo">
+                <h3>¿Cada cuánto debo hacerme una limpieza dental?</h3>
+                <i
+                  class="fa-solid fa-square-caret-down flecha"
+                  aria-hidden="true"
+                ></i>
+              </div>
+              <div class="acordeon_contenido">
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Tempora quaerat illo itaque ipsum, nobis explicabo deserunt.
+                </p>
+              </div>
+            </div>
+            <div class="acordeon_item wow fadeInUp" data-wow-delay="0.1s">
+              <div class="acordeon_titulo">
+                <h3>¿El blanqueamiento daña mis dientes?</h3>
+                <i
+                  class="fa-solid fa-square-caret-down flecha"
+                  aria-hidden="true"
+                ></i>
+              </div>
+              <div class="acordeon_contenido">
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Tempora quaerat illo itaque ipsum, nobis explicabo deserunt.
+                </p>
+              </div>
+            </div>
+            <div class="acordeon_item wow fadeInUp" data-wow-delay="0.2s">
+              <div class="acordeon_titulo">
+                <h3>
+                  ¿A qué edad debe ir mi hijo al dentista por primera vez?
+                </h3>
+                <i
+                  class="fa-solid fa-square-caret-down flecha"
+                  aria-hidden="true"
+                ></i>
+              </div>
+              <div class="acordeon_contenido">
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Tempora quaerat illo itaque ipsum, nobis explicabo deserunt.
+                </p>
+              </div>
+            </div>
+            <div class="acordeon_item wow fadeInUp" data-wow-delay="0.3s">
+              <div class="acordeon_titulo">
+                <h3>¿Duele la extracción de una muela?</h3>
+                <i
+                  class="fa-solid fa-square-caret-down flecha"
+                  aria-hidden="true"
+                ></i>
+              </div>
+              <div class="acordeon_contenido">
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Tempora quaerat illo itaque ipsum, nobis explicabo deserunt.
+                </p>
+              </div>
+            </div>
+            <div class="acordeon_item wow fadeInUp" data-wow-delay="0.4s">
+              <div class="acordeon_titulo">
+                <h3>¿Cuánto tiempo dura un tratamiento de ortodoncia?</h3>
+                <i
+                  class="fa-solid fa-square-caret-down flecha"
+                  aria-hidden="true"
+                ></i>
+              </div>
+              <div class="acordeon_contenido">
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Tempora quaerat illo itaque ipsum, nobis explicabo deserunt.
+                </p>
+              </div>
+            </div>
+            <div class="acordeon_item wow fadeInUp" data-wow-delay="0.5s">
+              <div class="acordeon_titulo">
+                <h3>¿Aceptan pagos con tarjeta o a meses sin intereses?</h3>
+                <i
+                  class="fa-solid fa-square-caret-down flecha"
+                  aria-hidden="true"
+                ></i>
+              </div>
+              <div class="acordeon_contenido">
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Tempora quaerat illo itaque ipsum, nobis explicabo deserunt.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+      <br /><br />
+      <section class="contacto" id="contacto">
+        <article class="ancho contenedor">
+          <div class="titulo wow fadeInDown">
+            <h1>Contacto</h1>
+          </div>
+
+          <form class="formulario wow fadeInUp" id="formulario" novalidate>
+            <div class="campo">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" />
+            </div>
+
+            <div class="campo">
+              <label for="correo">Correo electrónico</label>
+              <input type="email" id="correo" name="correo" />
+            </div>
+
+            <div class="campo">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" />
+            </div>
+
+            <div class="campo">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="5"></textarea>
+            </div>
+            <button type="submit" class="boton boton_cabecera">Enviar</button>
+          </form>
+        </article>
+      </section>
     </main>
+    <br /><br />
+    <footer class="ancho contenedor">
+      <br />
+      <div class="redes">
+        <a href="#" aria-label="Facebook"
+          ><i class="fa-brands fa-facebook-f"></i
+        ></a>
+        <a href="#" aria-label="Instagram"
+          ><i class="fa-brands fa-instagram"></i
+        ></a>
+        <a href="#" aria-label="Twitter"
+          ><i class="fa-brands fa-x-twitter"></i
+        ></a>
+      </div>
+      <div class="mis_datos">
+        <h4>Jose Angel Espinosa García</h4>
+        <h4>Desarrollo Frontend</h4>
+        <h4>9SB</h4>
+      </div>
+    </footer>
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.js"></script>
     <script src="wow.min.js"></script>
     <script>
       new WOW().init();
+
+      $("#boton_menu").click(function () {
+        $("#menu").slideToggle();
+      });
       $("#slider").responsiveSlides({
         auto: true,
         nav: true,
@@ -301,6 +522,27 @@
           '<i class="fa-solid fa-chevron-left" aria-hidden="true"></i><span class="fa-sr-only"></span>',
         nextText:
           '<i class="fa-solid fa-chevron-right" aria-hidden="true"></i><span class="fa-sr-only"></span>',
+      });
+      $(".acordeon_titulo").click(function () {
+        var t = $(this);
+        var tp = t.next();
+        tp.slideToggle();
+        t.find(".flecha").toggleClass("rotarflecha");
+      });
+
+      $("#formulario").submit(function (e) {
+        var errores = 0;
+
+        $("#formulario input, #formulario textarea").each(function () {
+          if ($(this).val() == "") {
+            $(this).css("border-color", "red");
+            errores++;
+          } else {
+            $(this).css("border-color", "");
+          }
+        });
+
+        e.preventDefault();
       });
     </script>
   </body>
