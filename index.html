@@ -4,7 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Proyecto Final</title>
-
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css"
+    />
+    <link rel="stylesheet" href="responsiveslides.css" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="responsive.css" />
     <link
@@ -58,40 +62,183 @@
 
     <main>
       <section class="inicio" id="inicio">
-  <div class="ancho slider">
-    <ul class="rslides" id="slider">
-      <li class="slider_item">
-        <img src="images/slide1-bienvenida.jpg" alt="Doctor de la clínica" />
-        <div class="slider_texto">
-          <h1>Dr. Van der Sar</h1>
-          <p>¡Dr. Van der Sar te da la bienvenida!</p>
-          <a href="#contacto" class="boton">Agendar una cita</a>
+        <div class="ancho slider">
+          <ul class="rslides" id="slider">
+            <li class="slider_item">
+              <img
+                src="images/slide1-bienvenida.jpg"
+                alt="Doctor de la clínica"
+              />
+              <div class="slider_texto">
+                <h1>Dr. Van der Sar</h1>
+                <p>¡Dr. Van der Sar te da la bienvenida!</p>
+                <a href="#contacto" class="boton boton_cabecera"
+                  >Agendar una cita</a
+                >
+              </div>
+            </li>
+
+            <li class="slider_item">
+              <img
+                src="images/slide2-consulta.jpg"
+                alt="Consulta con un especialista"
+              />
+              <div class="slider_texto">
+                <h2>Agenda tu cita</h2>
+                <p>
+                  Nuestros especialistas, te brindarán una atención de
+                  calidad...
+                </p>
+                <a href="#contacto" class="boton boton_cabecera"
+                  >Agendar una cita</a
+                >
+              </div>
+            </li>
+
+            <li class="slider_item">
+              <img
+                src="images/slide3-citas.jpg"
+                alt="Agenda tu cita con nosotros"
+              />
+              <div class="slider_texto">
+                <h2>Agenda tu cita</h2>
+                <p>
+                  Agenda tu cita, dale la atención que se merece tu sonrisa!...
+                </p>
+                <a href="#contacto" class="boton boton_cabecera"
+                  >Agendar una cita</a
+                >
+              </div>
+            </li>
+          </ul>
+          <div class="slider_flechas" id="slider_flechas"></div>
         </div>
-      </li>
+      </section>
+<br><br>
+      <section class="servicios" id="servicios">
+        <article class="ancho contenedor">
+          <div class="titulo wow fadeInDown">
+            <p class="subtitulo"><span>Contamos con personal capacitado</span></p>
+            <h1>Servicios</h1>
+            <br>
+          </div>
 
-      <li class="slider_item">
-        <img src="images/slide2-consulta.jpg" alt="Consulta con un especialista" />
-        <div class="slider_texto">
-          <h2>Agenda tu cita</h2>
-          <p>Agenda tu cita con nuestros especialistas, te brindarán una atención de calidad...</p>
-          <a href="#contacto" class="boton">Agendar una cita</a>
-        </div>
-      </li>
+          <div class="acordeon">
+            <details class="acordeon_item wow fadeInUp" data-wow-delay="0.0s">
+              <summary class="acordeon_titulo">
+                <img src="images/limpieza-dental.png" alt="Limpieza dental" />
+                <i class="fa-solid fa-square-caret-down flecha" aria-hidden="true"></i>
+              </summary>
+              <div class="acordeon_contenido">
+                <h3>Limpieza Dental</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Tempora quaerat illo itaque ipsum.
+                </p>
+              </div>
+            </details>
 
-      <li class="slider_item">
-        <img src="images/slide3-citas.jpg" alt="Agenda tu cita con nosotros" />
-        <div class="slider_texto">
-          <h2>Agenda tu cita</h2>
-          <p>Agenda tu cita con nuestros especialistas, te brindarán una atención de calidad...</p>
-          <a href="#contacto" class="boton">Agendar una cita</a>
-        </div>
-      </li>
-    </ul>
+            <details class="acordeon_item wow fadeInUp" data-wow-delay="0.2s">
+              <summary class="acordeon_titulo">
+                <img src="images/tratamiento-de-caries.png" alt="Tratamiento de caries" />
+                <i class="fa-solid fa-square-caret-down flecha" aria-hidden="true"></i>
+              </summary>
+              <div class="acordeon_contenido">
+                <h3>Tratamiento de caries</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Tempora quaerat illo itaque ipsum.
+                </p>
+              </div>
+            </details>
 
-    <div class="slider_flechas" id="slider_flechas"></div>
-  </div>
-</section>
+            <details class="acordeon_item wow fadeInUp" data-wow-delay="0.4s">
+              <summary class="acordeon_titulo">
+                <img src="images/extraccion-de-muelas.png" alt="Extracción de muelas" />
+                <i class="fa-solid fa-square-caret-down flecha" aria-hidden="true"></i>
+              </summary>
+              <div class="acordeon_contenido">
+                <h3>Extracción de muelas</h3>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Tempora quaerat illo itaque ipsum.
+                </p>
+              </div>
+            </details>
+          </div>
+        </article>
+      </section>
+<br><br>
+      <section class="nosotros ancho" id="nosotros">
+        <article class="ancho contenedor">
+          <div class="titulo wow fadeInDown">
+            <h1>Nosotros</h1>
+          </div>
+          <br>
+          <div class="tarjetas">
+            <!-- Tarjeta 1 -->
+            <div class="tarjeta wow fadeInUp" data-wow-delay="0.0s">
+              <div class="icono">
+                <a href="#"><i class="fas fa-award"></i></a>
+              </div>
+              <div class="fondo">
+                <h2>Servicio de Calidad</h2>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Tempora quaerat illo itaque ipsum.
+                </p>
+              </div>
+            </div>
+            <!-- Tarjeta 2 -->
+            <div class="tarjeta wow fadeInUp" data-wow-delay="0.0s">
+              <div class="icono">
+                <a href="#"><i class="fas fa-users"></i></a>
+              </div>
+              <div class="fondo">
+                <h2>Expertos Certificados</h2>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Tempora quaerat illo itaque ipsum.
+                </p>
+              </div>
+            </div>
+            <!-- Tarjeta 3 -->
+            <div class="tarjeta wow fadeInUp" data-wow-delay="0.0s">
+              <div class="icono">
+                <a href="#"><i class="fa-solid fa-handshake"></i></a>
+              </div>
+              <div class="fondo">
+                <h2>Empresa Responsable</h2>
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Tempora quaerat illo itaque ipsum.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+      <br><br>
 
+      <section class="doctores" id="doctores">
+        
+      </section>
     </main>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.js"></script>
+    <script src="wow.min.js"></script>
+    <script>
+      new WOW().init();
+      $("#slider").responsiveSlides({
+        auto: true,
+        nav: true,
+        speed: 200,
+        navContainer: "#slider_flechas",
+        prevText:
+          '<i class="fa-solid fa-chevron-left" aria-hidden="true"></i><span class="fa-sr-only"></span>',
+        nextText:
+          '<i class="fa-solid fa-chevron-right" aria-hidden="true"></i><span class="fa-sr-only"></span>',
+      });
+    </script>
   </body>
 </html>

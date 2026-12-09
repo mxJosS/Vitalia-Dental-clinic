@@ -1,0 +1,22 @@
+@media (max-width: 430px){
+      .slider_item img {
+        height: 380px;
+    }
+
+    .slider_texto {
+        padding: 0 50px;
+    }
+
+    .slider_texto h1,
+    .slider_texto h2 {
+        font-size: 28px;
+    }
+
+    .slider_texto p {
+        font-size: 16px;
+    }
+
+    .slider_flechas {
+        padding: 0 10px;
+    }
+}
