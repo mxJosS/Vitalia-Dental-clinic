@@ -285,12 +285,19 @@ html{
   padding: 20px;
   color: white;
 }
+
 .tarjeta h1{
   text-align: center;
 }
 .icono{
   color: var(--verde2);
   border: 2px solid var(--verde2);
+  border-radius: 6px;
+  padding: 6px;
+}
+.icono:hover{
+  color: var(--verde3);
+  border: 2px solid var(--verde3);
   border-radius: 6px;
   padding: 6px;
 }
@@ -312,8 +319,90 @@ html{
   border-radius: 20px;
 }
 
+.doctores .titulo h1{
+  text-align: center;
+}
 
 
 
 
 
+
+.certificados {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.certificados img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--verde2);
+}
+
+.doctores .titulo p {
+  background-color: var(--verde3);
+  color: var(--blanco);
+  padding: 40px;
+  border-radius: 15px;
+  text-align: left;
+  margin-top: 15px;
+}
+
+.cv .doctores {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.dentista {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.dentista img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: opacity 0.3s;
+}
+
+/* Capa con el nombre y el botón, oculta hasta el hover */
+.dentista_info {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  text-align: center;
+  color: var(--blanco);
+  background-color: rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.dentista:hover img,
+.dentista:focus-within img {
+  opacity: 0.6;
+}
+
+.dentista:hover .dentista_info,
+.dentista:focus-within .dentista_info {
+  opacity: 1;
+}
+
+/* En celular no hay hover: la info se ve siempre */
+@media (hover: none) {
+  .dentista_info {
+    opacity: 1;
+    top: auto;
+  }
+}
