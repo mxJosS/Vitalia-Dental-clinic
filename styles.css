@@ -7,6 +7,9 @@
   --verde2: #72aa5b;
   --verde3: #3e622d;
   --blanco: #ffff;
+
+  --fuente-titulos: "Poppins", sans-serif;
+  --fuente-texto: "Open Sans", sans-serif;
 }
 
 * {
@@ -16,7 +19,7 @@
 }
 
 body {
-  font-family: "gg sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-family: var(--fuente-texto);
   font-size: 16px;
   line-height: 1.5;
   background-color: #f6f6f6;
@@ -49,6 +52,14 @@ html{
 .barra_c i {
   color: var(--verde1);
   margin-inline-end: 8px;
+}
+
+
+.cabecera {
+  position: sticky;
+  top: 0;
+  z-index: 10; 
+  background-color: #f6f6f6;
 }
 
 .cabecera_contenido {
@@ -84,7 +95,7 @@ html{
 .boton_cabecera:hover {
   background-color: var(--verde3);
 }
-/* Botón hamburguesa: oculto en computadora */
+
 .boton_menu {
   display: none;
   background: none;
@@ -282,7 +293,7 @@ html{
 }
 
 .acordeon_contenido {
-  display: none; /* escondido hasta hacer clic */
+  display: none; 
   padding: 20px;
 }
 .fondo{
@@ -429,11 +440,13 @@ html{
   width: 100%;
   aspect-ratio: 3 / 2;
   object-fit: cover;
-  transition: transform 0.4s;
+  filter: grayscale(100%); /* blanco y negro */
+  transition: 0.4s;
 }
 
 .galeria img:hover {
   transform: scale(1.08);
+  filter: grayscale(0%); /* regresa el color */
 }
 
 .preguntas .titulo h1 {
@@ -512,7 +525,7 @@ html{
   cursor: pointer;
 }
 
-/* Footer */
+
 footer {
   background-color: var(--verde3);
   color: var(--blanco);
@@ -529,7 +542,7 @@ footer {
   margin-bottom: 25px;
 }
 
-/* Íconos redondos */
+
 .redes a {
   width: 45px;
   height: 45px;
@@ -556,4 +569,44 @@ footer {
 .mis_datos h4:first-child {
   font-weight: bold;
   font-size: 18px;
+}
+
+/* Títulos con la segunda tipografía */
+h1, h2, h3, h4 {
+  font-family: var(--fuente-titulos);
+}
+
+/* Video de servicios */
+.video {
+  width: 100%;
+  margin-top: 30px;
+  border-radius: 15px;
+}
+
+/* Sombras */
+.dentista,
+.acordeon_item {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Botón subir */
+.boton_subir {
+  display: none; /* aparece con jQuery al hacer scroll */
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 20;
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  text-align: center;
+  border-radius: 50%;
+  background-color: var(--verde3);
+  color: var(--blanco);
+  font-size: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.boton_subir:hover {
+  background-color: var(--verde2);
 }
