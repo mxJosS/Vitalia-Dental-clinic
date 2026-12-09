@@ -12,6 +12,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="responsive.css" />
     <link
@@ -56,8 +57,8 @@
         <nav class="menu" id="menu" aria-label="Menú principal">
           <ul>
             <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#nosotros">Nosotros</a></li>
             <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
             <li><a href="#doctores">Doctores</a></li>
             <li><a href="#galeria">Galería</a></li>
             <li><a href="#preguntas">Preguntas</a></li>
@@ -192,6 +193,7 @@
           </div>
 
           <video class="video wow fadeInUp" src="images/Reel-servicios-dentales-10s.mp4" autoplay muted loop playsinline></video>
+          <button class="boton boton_cabecera boton_promo" id="abrir_modal">Ver promoción del mes</button>
         </article>
       </section>
       <br /><br />
@@ -327,35 +329,42 @@
             </p>
           </div>
           <div class="foto">
-            <img src="images/Revision-dental.webp" alt="Revision dental" />
+            <a href="images/Revision-dental.webp" data-fancybox="galeria" data-caption="Revision dental">
+              <img src="images/Revision-dental.webp" alt="Revision dental" />
+            </a>
           </div>
           <div class="foto">
-            <img
-              src="images/Planificacion-implantes.webp"
-              alt="Planificacion de implantes"
-            />
+            <a href="images/Planificacion-implantes.webp" data-fancybox="galeria" data-caption="Planificacion de implantes">
+              <img src="images/Planificacion-implantes.webp" alt="Planificacion de implantes" />
+            </a>
           </div>
           <div class="foto">
-            <img
-              src="images/Ortodoncia-alineadores.webp"
-              alt="Ortodoncia de alineadores"
-            />
+            <a href="images/Ortodoncia-alineadores.webp" data-fancybox="galeria" data-caption="Ortodoncia de alineadores">
+              <img src="images/Ortodoncia-alineadores.webp" alt="Ortodoncia de alineadores" />
+            </a>
           </div>
           <div class="foto">
-            <img src="images/Odontopediatria.webp" alt="Odontopediatria" />
+            <a href="images/Odontopediatria.webp" data-fancybox="galeria" data-caption="Odontopediatria">
+              <img src="images/Odontopediatria.webp" alt="Odontopediatria" />
+            </a>
           </div>
           <div class="foto">
-            <img src="images/Limpieza.webp" alt="Limpieza general" />
+            <a href="images/Limpieza.webp" data-fancybox="galeria" data-caption="Limpieza general">
+              <img src="images/Limpieza.webp" alt="Limpieza general" />
+            </a>
           </div>
           <div class="foto">
-            <img
-              src="images/Blanqueamiento-dental.webp"
-              alt="Blanqueamiento dental"
-            />
+            <a href="images/Blanqueamiento-dental.webp" data-fancybox="galeria" data-caption="Blanqueamiento dental">
+              <img src="images/Blanqueamiento-dental.webp" alt="Blanqueamiento dental" />
+            </a>
           </div>
         </article>
       </section>
-      <br /><br />
+      <section class="parallax">
+        <h2>Tu sonrisa es nuestra prioridad</h2>
+        <p>Atención dental profesional en el centro de Mérida.</p>
+      </section>
+
       <section class="preguntas" id="preguntas">
         <article class="contenedor ancho">
           <div class="titulo wow fadeInDown">
@@ -490,6 +499,17 @@
       </section>
     </main>
     <br /><br />
+    <div class="modal" id="modal">
+      <div class="modal_contenido">
+        <button class="cerrar_modal" id="cerrar_modal" aria-label="Cerrar">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <i class="fa-solid fa-tooth modal_icono"></i>
+        <h2>¡Promoción del mes!</h2>
+        <p>10% de descuento en tu primera limpieza dental. Válido todo el mes.</p>
+      </div>
+    </div>
+
     <a href="#arriba" class="boton_subir" aria-label="Subir">
       <i class="fa-solid fa-arrow-up"></i>
     </a>
@@ -516,6 +536,7 @@
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.js"></script>
     <script src="wow.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
     <script>
       new WOW().init();
 
@@ -538,6 +559,16 @@
         } else {
           $(".boton_subir").fadeOut();
         }
+      });
+
+      Fancybox.bind("[data-fancybox]");
+
+      $("#abrir_modal").click(function () {
+        $("#modal").css("display", "flex");
+      });
+
+      $("#cerrar_modal").click(function () {
+        $("#modal").css("display", "none");
       });
 
       $(".acordeon_titulo").click(function () {

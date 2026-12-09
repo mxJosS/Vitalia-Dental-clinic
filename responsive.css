@@ -1,14 +1,12 @@
-/* Celular (iPhone): todo en una sola columna */
 @media (max-width: 430px) {
 
-    /* Barra superior y menú */
     .barra_c {
         flex-direction: column;
         gap: 5px;
     }
 
     .cabecera_contenido {
-        flex-wrap: wrap; /* el menú baja a su propia línea */
+        flex-wrap: wrap;
     }
 
     .cabecera_contenido img {
@@ -16,13 +14,12 @@
         height: auto;
     }
 
-    /* Menú hamburguesa */
     .boton_menu {
         display: block;
     }
 
     .menu {
-        display: none; /* escondido hasta tocar el botón */
+        display: none;
         width: 100%;
     }
 
@@ -31,7 +28,6 @@
         gap: 5px;
     }
 
-    /* Carrusel */
     .slider_item img {
         height: 380px;
     }
@@ -57,7 +53,6 @@
         grid-template-columns: 1fr;
     }
 
-
     .nosotros {
         padding: 20px;
     }
@@ -65,7 +60,6 @@
     .tarjetas {
         flex-direction: column;
     }
-
 
     .certificados img {
         width: 100px;
@@ -76,8 +70,15 @@
         grid-template-columns: 1fr;
     }
 
-
     .galeria .contenedor {
         grid-template-columns: 1fr;
+    }
+
+    .parallax h2 {
+        font-size: 28px;
+    }
+
+    .parallax p {
+        font-size: 16px;
     }
 }
